@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonpetal Farm — a night garden game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1026; height: 100%; overflow: hidden; }
+  #stage { display: block; width: 100vw; height: 100vh; cursor: pointer; }
+  #hint {
+    position: fixed; left: 50%; bottom: 8px; transform: translateX(-50%);
+    color: #9fb4e8; font: 12px/1.4 system-ui, sans-serif; opacity: .75;
+    pointer-events: none; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="800"></canvas>
+<div id="hint">1–5 seeds &nbsp;·&nbsp; C watering can &nbsp;·&nbsp; X harvest &nbsp;·&nbsp; Space end day &nbsp;·&nbsp; I inventory &nbsp;·&nbsp; K calendar</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
